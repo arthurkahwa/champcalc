@@ -4251,13 +4251,168 @@
       "sprintResult": null
     },
     {
-      "completed": false,
+      "completed": true,
       "country": "USA",
       "date": "2026-11-22",
       "hasSprint": false,
       "id": "r21",
       "name": "Las Vegas Grand Prix",
-      "raceResult": null,
+      "raceResult": [
+        {
+          "dnf": false,
+          "driverId": "max_verstappen",
+          "points": 25,
+          "position": 1,
+          "teamId": "red_bull"
+        },
+        {
+          "dnf": false,
+          "driverId": "norris",
+          "points": 18,
+          "position": 2,
+          "teamId": "mclaren"
+        },
+        {
+          "dnf": false,
+          "driverId": "piastri",
+          "points": 15,
+          "position": 3,
+          "teamId": "mclaren"
+        },
+        {
+          "dnf": false,
+          "driverId": "antonelli",
+          "points": 12,
+          "position": 4,
+          "teamId": "mercedes"
+        },
+        {
+          "dnf": false,
+          "driverId": "gasly",
+          "points": 10,
+          "position": 5,
+          "teamId": "alpine"
+        },
+        {
+          "dnf": false,
+          "driverId": "colapinto",
+          "points": 8,
+          "position": 6,
+          "teamId": "alpine"
+        },
+        {
+          "dnf": false,
+          "driverId": "hamilton",
+          "points": 6,
+          "position": 7,
+          "teamId": "ferrari"
+        },
+        {
+          "dnf": false,
+          "driverId": "sainz",
+          "points": 4,
+          "position": 8,
+          "teamId": "williams"
+        },
+        {
+          "dnf": false,
+          "driverId": "russell",
+          "points": 2,
+          "position": 9,
+          "teamId": "mercedes"
+        },
+        {
+          "dnf": false,
+          "driverId": "leclerc",
+          "points": 1,
+          "position": 10,
+          "teamId": "ferrari"
+        },
+        {
+          "dnf": false,
+          "driverId": "hulkenberg",
+          "points": 0,
+          "position": 11,
+          "teamId": "audi"
+        },
+        {
+          "dnf": false,
+          "driverId": "bortoleto",
+          "points": 0,
+          "position": 12,
+          "teamId": "audi"
+        },
+        {
+          "dnf": false,
+          "driverId": "bearman",
+          "points": 0,
+          "position": 13,
+          "teamId": "haas"
+        },
+        {
+          "dnf": false,
+          "driverId": "lawson",
+          "points": 0,
+          "position": 14,
+          "teamId": "rb"
+        },
+        {
+          "dnf": false,
+          "driverId": "hadjar",
+          "points": 0,
+          "position": 15,
+          "teamId": "red_bull"
+        },
+        {
+          "dnf": false,
+          "driverId": "rafael_camara",
+          "points": 0,
+          "position": 16,
+          "teamId": "haas"
+        },
+        {
+          "dnf": false,
+          "driverId": "stroll",
+          "points": 0,
+          "position": 17,
+          "teamId": "aston_martin"
+        },
+        {
+          "dnf": false,
+          "driverId": "bottas",
+          "points": 0,
+          "position": 18,
+          "teamId": "cadillac"
+        },
+        {
+          "dnf": true,
+          "driverId": "alonso",
+          "points": 0,
+          "position": 19,
+          "teamId": "aston_martin"
+        },
+        {
+          "dnf": true,
+          "driverId": "arvid_lindblad",
+          "points": 0,
+          "position": 20,
+          "teamId": "rb"
+        },
+        {
+          "dnf": true,
+          "driverId": "perez",
+          "points": 0,
+          "position": 21,
+          "teamId": "cadillac"
+        },
+        {
+          "dnf": true,
+          "driverId": "albon",
+          "points": 0,
+          "position": 22,
+          "teamId": "williams"
+        }
+      ],
       "round": 21,
       "sprintResult": null
     },
@@ -4304,24 +4459,24 @@
       "teamId": "red_bull"
     },
     {
-      "id": "russell",
-      "name": "George Russell",
-      "teamId": "mercedes"
-    },
-    {
       "id": "hamilton",
       "name": "Lewis Hamilton",
       "teamId": "ferrari"
     },
     {
-      "id": "leclerc",
-      "name": "Charles Leclerc",
-      "teamId": "ferrari"
+      "id": "russell",
+      "name": "George Russell",
+      "teamId": "mercedes"
     },
     {
       "id": "norris",
       "name": "Lando Norris",
       "teamId": "mclaren"
+    },
+    {
+      "id": "leclerc",
+      "name": "Charles Leclerc",
+      "teamId": "ferrari"
     },
     {
       "id": "piastri",
@@ -4369,6 +4524,11 @@
       "teamId": "audi"
     },
     {
+      "id": "sainz",
+      "name": "Carlos Sainz",
+      "teamId": "williams"
+    },
+    {
       "id": "ocon",
       "name": "Esteban Ocon",
       "teamId": "haas"
@@ -4377,11 +4537,6 @@
       "id": "alonso",
       "name": "Fernando Alonso",
       "teamId": "aston_martin"
-    },
-    {
-      "id": "sainz",
-      "name": "Carlos Sainz",
-      "teamId": "williams"
     },
     {
       "id": "albon",
@@ -4431,7 +4586,8 @@
         "1": 13,
         "2": 15,
         "3": 17,
-        "4": 17
+        "4": 17,
+        "5": 21
       },
       "audi": {
         "1": 13,
@@ -4443,7 +4599,9 @@
         "1": 13,
         "2": 15,
         "3": 16,
-        "4": 17
+        "4": 17,
+        "5": 21,
+        "6": 21
       },
       "ferrari": {
         "1": 20
@@ -4470,7 +4628,8 @@
         "1": 13,
         "2": 15,
         "3": 17,
-        "4": 17
+        "4": 17,
+        "5": 21
       }
     },
     "drivers": {
@@ -4504,7 +4663,8 @@
         "5": 17,
         "6": 17,
         "7": 19,
-        "8": 20
+        "8": 20,
+        "9": 21
       },
       "bearman": {
         "1": 14,
@@ -4514,7 +4674,8 @@
         "5": 17,
         "6": 17,
         "7": 19,
-        "8": 20
+        "8": 20,
+        "9": 21
       },
       "bortoleto": {
         "1": 14,
@@ -4524,7 +4685,8 @@
         "5": 16,
         "6": 17,
         "7": 18,
-        "8": 20
+        "8": 20,
+        "9": 21
       },
       "bottas": {
         "1": 13,
@@ -4535,7 +4697,8 @@
         "6": 16,
         "7": 18,
         "8": 19,
-        "9": 20
+        "9": 20,
+        "10": 21
       },
       "colapinto": {
         "1": 14,
@@ -4545,7 +4708,8 @@
         "5": 17,
         "6": 17,
         "7": 19,
-        "8": 20
+        "8": 20,
+        "9": 21
       },
       "gasly": {
         "1": 14,
@@ -4576,7 +4740,8 @@
         "5": 16,
         "6": 17,
         "7": 18,
-        "8": 20
+        "8": 20,
+        "9": 21
       },
       "lawson": {
         "1": 15,
@@ -4584,10 +4749,12 @@
         "3": 17,
         "4": 18,
         "5": 18,
-        "6": 18
+        "6": 18,
+        "7": 21
       },
       "leclerc": {
-        "1": 18
+        "1": 18,
+        "2": 21
       },
       "max_verstappen": {
         "1": 18
@@ -4615,7 +4782,8 @@
         "6": 16,
         "7": 18,
         "8": 19,
-        "9": 20
+        "9": 20,
+        "10": 21
       },
       "piastri": {
         "1": 16,
@@ -4634,7 +4802,8 @@
         "6": 19,
         "7": 19,
         "8": 19,
-        "9": 20
+        "9": 20,
+        "10": 21
       },
       "russell": {
         "1": 19
@@ -4648,7 +4817,8 @@
         "6": 18,
         "7": 18,
         "8": 19,
-        "9": 20
+        "9": 20,
+        "10": 21
       },
       "sainz": {
         "1": 13,
@@ -4670,7 +4840,8 @@
         "6": 16,
         "7": 18,
         "8": 19,
-        "9": 20
+        "9": 20,
+        "10": 21
       },
       "tsunoda": {
         "1": 13,
@@ -4681,13 +4852,14 @@
         "6": 16,
         "7": 18,
         "8": 19,
-        "9": 20
+        "9": 20,
+        "10": 21
       }
     }
   },
-  "lastNotifiedRound": 20,
-  "lastUpdatedRound": 20,
-  "pointsHash": "0b69c4aa2452201a2e525e87a6e38f5217ba1b9c92b422fef72ab2fa7065cd5d",
+  "lastNotifiedRound": 21,
+  "lastUpdatedRound": 21,
+  "pointsHash": "d563f234de039d30ea897c475a383a3e825e7ff889dd16494a30e2dd34d3a155",
   "pointsTable": {
     "fastestLapPoint": false,
     "racePoints": [
